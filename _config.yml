@@ -1,8 +1,7 @@
 # Site settings
 title: Data Star # site title
 description: >- # site description
-  I'm Mohammad Sadr, Here I will talk about Data and its applications.
-  Data Star it my blog name :)
+  Notes on building AI that works outside the demo.
 lang: en-US # default lang
 direction: ltr # text direction "ltr" | "rtl", can be overridden per page
 timezone: Asia/Tehran # set your timezone
@@ -12,11 +11,10 @@ mode: dark # fallback when JS is off; otherwise follows the OS setting until the
 
 # Profile settings
 author:
-  name: Data Star # author name
+  name: Mohammad Sadr # author name
   bio: >- # tell to the world
-    I'm going to publish some articles about Data Science and its applications.
-    You can find me <a href="https://github.com/msadr-git" target="_blank" rel="noopener">@github</a>.
-  username: tsadr # author username
+    AI/ML engineer building LLM agents that talk to real people.
+  username: msadr # author username
   github: msadr-git
   twitter:
   facebook:
