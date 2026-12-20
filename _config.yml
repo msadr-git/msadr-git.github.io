@@ -4,10 +4,11 @@ description: >- # site description
   I'm Mohammad Sadr, Here I will talk about Data and its applications.
   Data Star it my blog name :)
 lang: en-US # default lang
+direction: ltr # text direction "ltr" | "rtl", can be overridden per page
 timezone: Asia/Tehran # set your timezone
-image: # This image used for Open Graph more info https://ogp.me/
+image: assets/img/ogp.png # This image used for Open Graph more info https://ogp.me/
 repo: # site repo [optional]
-mode: dark # default theme "dark" | "light"
+mode: dark # fallback when JS is off; otherwise follows the OS setting until the visitor picks one
 
 # Profile settings
 author:

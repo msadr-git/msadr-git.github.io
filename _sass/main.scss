@@ -1,10 +1,10 @@
 // Fonts preferences
-$sans-family: Roboto, sans-serif;
-$mono-family: Consolas, monospace;
+$sans-family: Inter, Roboto, -apple-system, "Segoe UI", sans-serif;
+$mono-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
 $base-font-size: 16px;
 $medium-font-size: $base-font-size * 0.938;
 $small-font-size: $base-font-size * 0.875;
-$base-line-height: 1.85;
+$base-line-height: 1.8;
 
 // Font weight
 // $light-weight: 300; // uncomment if necessary
@@ -13,25 +13,25 @@ $bold-weight: 700;
 // $black-weight: 900; // uncomment if necessary
 
 //Light Colors
-$text-base-color: #434648;
-$text-link-blue: #003fff;
-$text-link-blue-active: #0036c7;
+$text-base-color: #3b4252;
+$text-link-blue: #0a7ea4;
+$text-link-blue-active: #075f7c;
 
-$black: #0d122b;
+$black: #111827;
 $light: #ececec;
 $smoke: #d2c7c7;
 $gray: #6b7886;
 $white: #fff;
 
 // Dark Colors
-$dark-text-base-color: #c7bebe;
-$dark-text-link-blue: #ff5277;
-$dark-text-link-blue-active: #ff2957;
+$dark-text-base-color: #cbd2dc;
+$dark-text-link-blue: #5eead4;
+$dark-text-link-blue-active: #2dd4bf;
 
-$dark-black: #131418;
+$dark-black: #0f141b;
 $dark-white: #eaeaea;
-$dark-light: #1b1d25;
-$dark-smoke: #4a4d56;
+$dark-light: #182029;
+$dark-smoke: #3a4452;
 $dark-gray: #767f87;
 
 // Width of the content area

@@ -7,9 +7,28 @@
   transition: background-color 75ms ease-in, border-color 75ms ease-in;
 }
 
+.notransition {
+  -webkit-transition: none;
+  -moz-transition: none; 
+  -ms-transition: none;
+  -o-transition: none;
+  transition: none;
+}
+
 html {
   overflow-x: hidden;
+  overflow-y: scroll;
   width: 100%;
+  // Give the canvas its own background. Safari does not always propagate
+  // the body background to the canvas when the body has `overflow-x:
+  // hidden`, which left the area below short pages blank (#45).
+  background-color: $white;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    background-color: $dark-black;
+  }
 }
 
 body,
@@ -134,12 +153,13 @@ ul {
     text-align: -webkit-match-parent;
   }
   li::before {
-    content: "\03BB";
+    content: "\FE63";
     display: inline-block;
-    width: 1em;
+    top: -1px;
+    width: 1.2em;
     position: relative;
-    margin-left: -1em;
-    font-weight: $bold-weight;
+    margin-inline-start: -1.3em;
+    font-weight: 700;
   }
 }
 
@@ -153,10 +173,9 @@ ol {
       content: counter(li);
       display: inline-block;
       width: 1em;
-      margin-right: 0.5em;
-      margin-left: -1.6em;
-      text-align: right;
-      direction: rtl;
+      margin-inline-end: 0.5em;
+      margin-inline-start: -1.6em;
+      text-align: end;
       font-weight: $bold-weight;
       font-size: $small-font-size;
     }
@@ -166,7 +185,7 @@ ol {
 ul,
 ol {
   margin-top: 0;
-  margin-left: $spacing-full;
+  margin-inline-start: $spacing-full;
 }
 
 li {
